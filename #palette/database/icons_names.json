@@ -18,6 +18,166 @@
       "packages": ["com.google.android.apps.weather"]
     },
     {
+      "name": "barklays",
+      "packages": ["com.barclaycardus", "com.barclays.android.barclaysmobilebanking"]
+    },
+    {
+      "name": "lloyds",
+      "packages": ["com.grppl.android.shell.CMBlloydsTSB73", "com.lloyds"]
+    },
+    {
+      "name": "creditkarma",
+      "packages": ["com.creditkarma.mobile.international","com.creditkarma.mobile"]
+    },
+    {
+      "name": "skyphone",
+      "packages": ["com.skyphone.app"]
+    },
+    {
+      "name": "vezeeta",
+      "packages": ["com.ionicframework.vezeetapatientsmobile694843"]
+    },
+    {
+      "name": "tuya",
+      "packages": ["com.tuya.smart"]
+    },
+    {
+      "name": "talabat",
+      "packages": ["com.talabat"]
+    },
+    {
+      "name": "tesco_grocery",
+      "packages": ["com.tesco.grocery.view"]
+    },
+    {
+      "name": "tescomobile",
+      "packages": ["uk.co.tescomobile.android"]
+    },
+    {
+      "name": "tescomobilecz",
+      "packages": ["cz.tescomobile.selfcare"]
+    },
+    {
+      "name": "tescoapp",
+      "packages": ["com.tmi.selfcare"]
+    },
+    {
+      "name": "soundcore",
+      "packages": ["com.oceanwing.soundcore"]
+    },
+    {
+      "name": "solidexplorer",
+      "packages": ["pl.solidexplorer2"]
+    },
+    {
+      "name": "shizuku",
+      "packages": ["moe.shizuku.privileged.api"]
+    },
+    {
+      "name": "onedotwarp",
+      "packages": ["com.cloudflare.onedotonedotonedotone"]
+    },
+    {
+      "name": "octopus_projects",
+      "packages": ["com.projects.octopus"]
+    },
+    {
+      "name": "monzo",
+      "packages": ["co.uk.getmondo"]
+    },
+    {
+      "name": "octopus",
+      "packages": ["com.octopuscards.nfc_reader"]
+    },
+    {
+      "name": "muse",
+      "packages": ["com.facebook.aura"]
+    },
+    {
+      "name": "miband1",
+      "packages": ["com.mc.miband1"]
+    },
+    {
+      "name": "miwearable",
+      "packages": ["com.xiaomi.wearable"]
+    },
+    {
+      "name": "xiaomi1",
+      "packages": ["com.mc.xiaomi1"]
+    },
+    {
+      "name": "hinge",
+      "packages": ["co.hinge.app"]
+    },
+    {
+      "name": "mandm",
+      "packages": ["com.mandm.mandm"]
+    },
+    {
+      "name": "ibispaint",
+      "packages": ["jp.ne.ibis.ibispaintx.app"]
+    },
+    {
+      "name": "gamesir",
+      "packages": ["com.xiaoji.xtouch.google"]
+    },
+    {
+      "name": "bumble",
+      "packages": ["com.bumble.app"]
+    },
+    {
+      "name": "gamehub",
+      "packages": ["com.xiaoji.egggame"]
+    },
+    {
+      "name": "game_hub",
+      "packages": ["com.game.hub"]
+    },
+    {
+      "name": "dubizzle",
+      "packages": ["com.olxmena.horizontal"]
+    },
+    {
+      "name": "dcircles",
+      "packages": ["com.dcircles.android"]
+    },
+    {
+      "name": "drbridge",
+      "packages": ["com.drbridge.Doctors"]
+    },
+    {
+      "name": "deliveroo",
+      "packages": ["com.deliveroo.orderapp"]
+    },
+    {
+      "name": "automate",
+      "packages": ["com.llamalab.automate"]
+    },
+    {
+      "name": "booking",
+      "packages": ["com.booking"]
+    },
+    {
+      "name": "bitwarden",
+      "packages": ["com.x8bit.bitwarden"]
+    },
+    {
+      "name": "alembicons",
+      "packages": ["com.kaanelloed.iconeration"]
+    },
+    {
+      "name": "apkmirror",
+      "packages": ["com.apkmirror.helper.prod"]
+    },
+    {
+      "name": "asda",
+      "packages": ["com.asda.android"]
+    },
+    {
+      "name": "ashell",
+      "packages": ["in.sunilpaulmathew.ashell"]
+    },
+    {
       "name": "grok",
       "packages": ["ai.x.grok"]
     },
